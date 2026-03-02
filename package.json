@@ -1,0 +1,29 @@
+{
+  "name": "maestro-perf-pipeline",
+  "version": "0.1.0",
+  "description": "E2E performance pipeline for React Native apps using Maestro + rn-perf-score",
+  "license": "MIT",
+  "bin": {
+    "maestro-perf": "./bin/maestro-perf.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates"
+  ],
+  "dependencies": {
+    "pixelmatch": "^6.0.0",
+    "pngjs": "^7.0.0"
+  },
+  "peerDependencies": {
+    "rn-perf-score": ">=0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "rn-perf-score": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
